@@ -1,0 +1,10 @@
+numpy
+pandas
+torch
+librosa
+soundfile
+matplotlib
+scipy
+tqdm
+threadpoolctl
+gradio

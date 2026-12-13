@@ -1,0 +1,12 @@
+{
+  "split": "test",
+  "samples": 400,
+  "CER": 0.784727296884342,
+  "WER": 1.1507475813544414,
+  "inference_seconds": 7.997282262995213,
+  "mean_seconds_per_utterance_batched": 0.019993205657488033,
+  "real_time_factor": 0.003745238088361675,
+  "eos_rate": 0.94,
+  "parameters": 1408544,
+  "batch_size": 16
+}

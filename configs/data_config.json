@@ -1,0 +1,26 @@
+{
+  "seed": 42,
+  "sample_rate": 16000,
+  "min_seconds": 1.0,
+  "max_seconds": 10.0,
+  "max_chars": 150,
+  "counts": {
+    "train": 5000,
+    "validation": 400,
+    "test": 400
+  },
+  "sources": {
+    "train": "train-clean-100",
+    "validation": "dev-clean",
+    "test": "test-clean"
+  },
+  "n_fft": 512,
+  "win_length": 400,
+  "hop_length": 160,
+  "n_mels": 80,
+  "fmin": 0,
+  "fmax": 8000,
+  "normalization": "per_utterance_per_mel_cmvn",
+  "dataset_id": "cd8aa65492d9",
+  "bundle": "librispeech_cd8aa65492d9.zip"
+}

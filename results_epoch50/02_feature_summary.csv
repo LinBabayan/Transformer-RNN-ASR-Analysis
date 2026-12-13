@@ -1,0 +1,4 @@
+split,recordings,min_frames,mean_frames,max_frames,max_tokens,unknown_chars
+test,400,143,534.6225,999,151,0
+train,5000,142,595.903,1001,152,0
+validation,400,170,515.255,986,150,0

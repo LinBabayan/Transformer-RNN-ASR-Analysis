@@ -1,0 +1,4 @@
+split,recordings,speakers,hours,mean_seconds,median_seconds,mean_chars,total_words
+train,5000,250,8.266,5.951,5.912,85.28,80978
+validation,400,40,0.572,5.145,4.73,73.88,5619
+test,400,40,0.593,5.338,5.067,75.26,5685
